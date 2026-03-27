@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Welcome {{ user.name }}</h2>
+
+<div class="card">
+    <h3>📊 Profile</h3>
+    <p>Location: {{ user.location }}</p>
+    <p>Income: ₹{{ user.income }}</p>
+    <p>Family Size: {{ user.family_size }}</p>
+    <p>Status: {{ user.employment_status }}</p>
+</div>
+
+<div class="card">
+    <h3>⚠️ Risk Level: {{ risk }}</h3>
+</div>
+
+<div class="card">
+    <h3>🏛️ Schemes</h3>
+    <ul>
+        {% for s in recommendations.schemes %}
+        <li>{{ s }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="card">
+    <h3>💼 Job Suggestions</h3>
+    <ul>
+        {% for j in recommendations.jobs %}
+        <li>{{ j }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="card">
+    <h3>📚 Skills to Learn</h3>
+    <ul>
+        {% for s in recommendations.skills %}
+        <li>{{ s }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="card">
+    <h3>💡 Advice</h3>
+    <ul>
+        {% for a in advice %}
+        <li>{{ a }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+</body>
+</html>
