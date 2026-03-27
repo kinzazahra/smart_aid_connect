@@ -114,12 +114,6 @@ This project aims to:
 
 ---
 
-## ⭐ Contribution
-
-Feel free to fork this project and improve it!
-
----
-
 ## 📌 Note
 
 This project is built for educational, social impact, and hackathon purposes.
